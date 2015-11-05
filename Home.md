@@ -1,4 +1,4 @@
-# Welcome to the MSOfficeAppLauncherNext32 wiki!
+# Welcome to the wiki for my App Launcher (32-bit)!
 
 This is the first page.
 
