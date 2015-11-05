@@ -1,4 +1,4 @@
-## This page contains an old changelog from the 32-bit version of my app launcher.
+## This page contains the old changelogs from the 32-bit version of my app launcher.
 All text is the same as the original text except for some formatting and fixing stuff Markdown doesn't like.
 
 ### 32-Bit Version History Window (before I used an HTML RSS feed.)
