@@ -4,7 +4,9 @@ If you're like any ordinary user, you're probably asking yourself, "Should I use
 ***
 First, you should probably read [[this Microsoft article|http://windows.microsoft.com/en-us/windows/32-bit-and-64-bit-windows#1TC=windows-7]] and come back here to read the rest of this page.
 
-(Hopefully you understand the Microsoft article because it's presented better than I originally wrote. Now on with the regular text!) However, 64-bit Windows comes at a cost, and that cost is that programs written for 32-bit Windows are placed in a different folder, (Program Files x86 on 64-bit Windows; Program Files on 32-bit,) from the programs written for 64-bit Windows, (regular Program Files on 64-bit Windows,) when installed on 64-bit Windows because of something called WOW64, or, Windows On Windows (although the Windows Vista for Dummies book says that WOW64 isn't the same thing as the old WOW from older Windows, probably because the old WOW allowed 16-bit software to run on 32-bit Windows.)
+(Hopefully you understand the Microsoft article because it's presented better than I originally wrote. Now on with the regular text!)
+
+ However, 64-bit Windows comes at a cost, and that cost is that programs written for 32-bit Windows are placed in a different folder, (Program Files x86 on 64-bit Windows; Program Files on 32-bit,) from the programs written for 64-bit Windows, (regular Program Files on 64-bit Windows,) when installed on 64-bit Windows because of something called WOW64, or, Windows On Windows (although the Windows Vista for Dummies book says that WOW64 isn't the same thing as the old WOW from older Windows, probably because the old WOW allowed 16-bit software to run on 32-bit Windows.)
 
 I recommend reading up more about WOW64 because it does a lot more than just a different install folder.
 
@@ -18,14 +20,3 @@ The reason the 64-bit version of the App Launcher can run on the 32-bit version 
 ***
 
 I was going to put the entire 32-bit vs 64-bit editions page on here, but, because it's getting so long as it is, I decided to [[put it on its own page|How-do-I-figure-out-whether-my-computer-is-32-bit-or-64-bit?]].
-
-
-
-
-
-
-
-
-
-
-]]
