@@ -8,7 +8,7 @@ First, you should probably read [[this Microsoft article|http://windows.microsof
 
  However, 64-bit Windows comes at a cost, and that cost is that programs written for 32-bit Windows are placed in a different folder, (Program Files x86 on 64-bit Windows; Program Files on 32-bit,) from the programs written for 64-bit Windows, (regular Program Files on 64-bit Windows,) when installed on 64-bit Windows because of something called WOW64, or, Windows On Windows (although the Windows Vista for Dummies book says that WOW64 isn't the same thing as the old WOW from older Windows, probably because the old WOW allowed 16-bit software to run on 32-bit Windows.)
 
-I recommend reading up more about WOW64 because it does a lot more than just a different install folder.
+I recommend reading up [[more about WOW64|https://en.m.wikipedia.org/wiki/WoW64]] because it does a lot more than just a different install folder.
 
 
 ***
